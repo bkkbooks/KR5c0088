@@ -1,0 +1,88 @@
+canonical_identifier: bkk:krp/KR5c0088/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5c0088/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 道德真經口義
+  date: '2015-08-29 00:19:51.094974'
+  source:
+    repository: kanripo
+    path: KR5c0088
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0088_000-ZTDZ.yaml, hash: 'sha256:869bc6ac88a460e5a0a7c243b7387292f592877d35246d71c50cd37308d3f296'}
+  - {seq: 1, filename: KR5c0088_001-ZTDZ.yaml, hash: 'sha256:61a2f0d5c49be1a264ef0d3a42f809c63ae8f62ca2633487547a010671c146ef'}
+  - {seq: 2, filename: KR5c0088_002-ZTDZ.yaml, hash: 'sha256:d28b2195f55131cf1d9cf9e5a8e02f92d6aa5b31e9dbbd44c836c140b612ec24'}
+  - {seq: 3, filename: KR5c0088_003-ZTDZ.yaml, hash: 'sha256:d090833c65f61e67821e23a19c823929a87eb8cfc3489af0046fe3fb8206bfb6'}
+  - {seq: 4, filename: KR5c0088_004-ZTDZ.yaml, hash: 'sha256:4aca1f618e3cc8a4ee08414ba8d077ab019e13a49c11075b07b638af5d47d756'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0088_000-ZTDZ.markers.yaml, hash: 'sha256:ab375e083050e1f36c1d8bbaac9460fe0d0b03e5495e315c8c98f37274d92c9e'}
+  - {seq: 1, role: markers, filename: assets/KR5c0088_001-ZTDZ.markers.yaml, hash: 'sha256:db44e0b5a0463b0545c47af1ba4699d1aed87401e6c50150ec9ccffbe09e0e9f'}
+  - {seq: 2, role: markers, filename: assets/KR5c0088_002-ZTDZ.markers.yaml, hash: 'sha256:67bc31da39dc1d862d3b74e75ff1e89e496769e65523c8350672e17abd7e1301'}
+  - {seq: 3, role: markers, filename: assets/KR5c0088_003-ZTDZ.markers.yaml, hash: 'sha256:942b9fe0d1557705d5cdfdf1a5a049eb2b4cc358e65e8ebff28c61ffb50b0cdd'}
+  - {seq: 4, role: markers, filename: assets/KR5c0088_004-ZTDZ.markers.yaml, hash: 'sha256:ea0a33ca595d5d3896c67887a89a95e1ebe3dde8bf6355d72fe9333a6279ad1d'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0088_SJB_000-120696b
+    span:
+    - body
+    - 0
+    - 699
+  label: juan 000
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR5c0088_SJB_001-120697b
+    span:
+    - body
+    - 0
+    - 6551
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR5c0088_SJB_002-120704c
+    span:
+    - body
+    - 0
+    - 4833
+  label: juan 002
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR5c0088_SJB_003-120710b
+    span:
+    - body
+    - 0
+    - 7201
+  label: juan 003
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR5c0088_SJB_004-120718b
+    span:
+    - body
+    - 0
+    - 5822
+  label: juan 004
+  type: section
+  level: 1
+hash: sha256:55b6a4ae3f9eab893d1dbb461e12db1ec56f4608557c0c1b5c215fd26455df48
